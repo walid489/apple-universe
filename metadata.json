@@ -1,0 +1,6 @@
+{
+  "name": "Apple Store",
+  "description": "A pixel-perfect, premium Apple Store landing page with a modern aesthetic, smooth animations, categories, and shopping card integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
